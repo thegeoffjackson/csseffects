@@ -1,0 +1,99 @@
+/*
+ * CSS Effects Description
+ *
+ * Image Effect:
+ * The .animated-image uses a keyframe animation called 'sway'
+ * to gently move the image left and right
+ * over 2 seconds, repeating indefinitely and easing in and out.
+ *
+ * Button Effect:
+ * The .transformed-button uses a CSS transition on the 'transform'
+ * and 'background-color' properties. On hover, the button rotates 10
+ * degrees and changes color.
+ */
+
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f4f4f9;
+    color: #333;
+    margin: 0;
+    padding: 20px;
+    text-align: center;
+}
+
+header {
+    margin-bottom: 40px;
+    padding: 20px;
+    border-bottom: 2px solid #ccc;
+}
+
+.element-container {
+    margin: 30px auto;
+    padding: 20px;
+    background-color: #fff;
+    border-radius: 8px;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+    max-width: 600px;
+}
+
+h2 {
+    color: #007bff;
+}
+
+p {
+    font-size: 0.9em;
+    color: #666;
+}
+
+/* --- Image Animation Effect --- */
+.animated-image {
+    width: 100%;
+    max-width: 300px;
+    height: auto;
+    border-radius: 5px;
+    
+    animation: sway 2s infinite alternate ease-in-out;
+}
+
+/* Define the sway keyframe animation */
+@keyframes sway {
+    0% {
+        transform: translateX(0px); 
+    }
+    100% {
+        transform: translateX(10px); 
+    }
+}
+
+/* --- Button Transition Effect --- */
+.transformed-button {
+    padding: 10px 20px;
+    font-size: 16px;
+    background-color: #28a745;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    /* Apply the transition to the specified properties */
+    transition: transform 0.3s ease-in-out, background-color 0.3s ease;
+}
+
+/* Change the properties on hover */
+.transformed-button:hover {
+    background-color: #1e7e34;
+    transform: rotate(10deg); /* Rotates the button 10 degrees */
+}
+
+/* --- Hover Color Requirement --- */
+.hover-link {
+    color: #007bff; /* Default link color */
+    text-decoration: none;
+    /* Apply a smooth transition for the color change */
+    transition: color 0.3s ease;
+}
+
+/* Change the color of the hover state to #FFA500 */
+.hover-link:hover {
+    color: #FFA500; /* Orange */
+}
